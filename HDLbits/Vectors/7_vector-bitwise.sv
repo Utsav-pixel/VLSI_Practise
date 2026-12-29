@@ -7,7 +7,7 @@ module top_module (
 );
 
     assign out_or_bitwise = a | b;
-    assign out_or_logical = (a != 3'b000 | b != 3'b000) ? 1'b1 : 1'b0;
+    assign out_or_logical = a || b;
     assign out_not = {( ~ b ), ( ~ a )};
     // https://hdlbits.com/problems/verilog-language/vectors/vector-bitwise/
 

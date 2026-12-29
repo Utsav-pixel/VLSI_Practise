@@ -21,7 +21,7 @@ module top_module (
         .out(t)
     );
     assign y = t & c;
-    https://hdlbits.com/problems/verilog-language/modules-hierarchy/connect-ports-position/
+    // https://hdlbits.com/problems/verilog-language/modules-hierarchy/connect-ports-position/
 
 endmodule
 

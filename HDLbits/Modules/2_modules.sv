@@ -19,5 +19,5 @@ module child_func (
 );
 
     assign y = a^b;
-    https://hdlbits.com/problems/verilog-language/modules-hierarchy/modules/
+    // https://hdlbits.com/problems/verilog-language/modules-hierarchy/modules/
 endmodule
